@@ -1,6 +1,16 @@
 {
   "versions": [
     {
+      "version": "0.5.2",
+      "date": "2026-12-21",
+      "highlights": [
+        "New versions are offered during a licence window too"
+      ],
+      "changed": [
+        "The \"new version available\" banner and the dialog at start now show while a licence window is running too; before, they stayed hidden for the whole window. Update between events, not during one."
+      ]
+    },
+    {
       "version": "0.5.1",
       "date": "2026-12-21",
       "highlights": [
