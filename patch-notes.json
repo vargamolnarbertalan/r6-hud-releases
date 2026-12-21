@@ -1,6 +1,23 @@
 {
   "versions": [
     {
+      "version": "0.5.1",
+      "date": "2026-12-21",
+      "highlights": [
+        "Choose a player's country from a list with flags",
+        "Readiness warns about the active overlay pack's missing files",
+        "Buttons instead of underlined links"
+      ],
+      "new": [
+        "A player's country is chosen from a fixed list of the flags the overlays can show, each with its English name and code (\"Hungary (hu)\"). Type to search; No country leaves the flag out."
+      ],
+      "changed": [
+        "Readiness warns about every file the active overlay pack uses that has not been uploaded: on the generic pack the loop video and the backup avatar, on MNEB the loop video and the four frames.",
+        "The account, connection and licence area in the top bar is one button that opens My account.",
+        "Links to other pages are buttons with an arrow, not underlined text, everywhere in the app and the user guide."
+      ]
+    },
+    {
       "version": "0.5.0",
       "date": "2026-12-21",
       "highlights": [
