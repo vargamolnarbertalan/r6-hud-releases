@@ -1,0 +1,134 @@
+{
+  "versions": [
+    {
+      "version": "0.5.0",
+      "date": "2026-12-21",
+      "highlights": [
+        "Help: patch notes, a getting-started guide and a full user guide",
+        "The search finds every player, team, setting, overlay and help topic",
+        "A dialog at start when a new version is out"
+      ],
+      "new": [
+        "Help replaces Tutorial: Patch notes, Get started and a User guide that explains every page, every control and what to do when something goes wrong.",
+        "The search (Ctrl+K) finds every player and team, the parts of Settings, My account and Overlays, each overlay, the user guide and the patch notes.",
+        "At start, when a newer R6 HUD is out, a dialog offers the download and shows what's new (also on a lifetime licence).",
+        "Each player on Match has a button that opens them in Teams and players.",
+        "The account name in the top bar opens My account."
+      ],
+      "fixed": [
+        "A lifetime licence no longer hides the \"new version available\" banner."
+      ]
+    },
+    {
+      "version": "0.4.1",
+      "date": "2026-12-21",
+      "highlights": [
+        "Switching the overlay pack reloads the open overlays at once",
+        "Match marks problems as Readiness does",
+        "A connected camera's glow pulses, the icon stays still"
+      ],
+      "changed": [
+        "Switching the overlay pack reloads every overlay open in your streaming tool with the new pack's layout, also while a match is on air.",
+        "Match marks each problem with the red problem mark used on Readiness, instead of the warning triangle.",
+        "Camera status: a connected camera's icon stays still; only its green glow pulses."
+      ]
+    },
+    {
+      "version": "0.4.0",
+      "date": "2026-12-20",
+      "highlights": [
+        "Camera status for every position on Match",
+        "Rebind every hotkey; key labels for any Windows layout",
+        "Choose the overlay server's port and network"
+      ],
+      "new": [
+        "Camera status on Match: each position shows whether its camera is connected (green camera) or not (yellow crossed-out camera), as the overlays open in your streaming tool see it.",
+        "Rebind every hotkey in Settings > Hotkeys; key labels follow any Windows keyboard layout.",
+        "Overlay server network: choose the port and the network interface in Settings > Overlay server. This PC only stays the default.",
+        "One active overlay pack: the Overlays page shows one address per overlay, and switching the pack asks first.",
+        "Player aliases: \"Other names\" on a player; the screenshot reader matches them too.",
+        "Branding per pack: the backup avatar, loop video and frames are set separately for each pack.",
+        "Lifetime licence, and the licence end date with its year in the top bar.",
+        "Screenshot reader (Beta): \"Save for debugging\" keeps a screenshot and what was read in Downloads\\R6 HUD screenshot reader, to send on when it reads wrong."
+      ],
+      "changed": [
+        "Match shows problems only; warnings are on Readiness.",
+        "Camera views: the account's settings are every PC's default; save only for a PC that differs.",
+        "The app says \"your streaming tool\" instead of naming one.",
+        "Storage per account: 600 MB."
+      ]
+    },
+    {
+      "version": "0.3.3",
+      "date": "2026-12-20",
+      "highlights": [
+        "Every dialog fits the window, its buttons always in view"
+      ],
+      "fixed": [
+        "Every dialog is centred in the window and fits it; it scrolls inside, and its buttons stay in view (the player dialog could run off the window before)."
+      ]
+    },
+    {
+      "version": "0.3.2",
+      "date": "2026-12-20",
+      "highlights": [
+        "The screenshot reader places more names"
+      ],
+      "changed": [
+        "Screenshot reader: on a side whose team is known, a name is placed from a lower match score.",
+        "Screenshot reader: \"_\" and \"-\" separate a team tag from the name, like \".\" and a space.",
+        "Screenshot reader: the start of a nickname (4 letters or more) is placed as \"check\", never as sure."
+      ]
+    },
+    {
+      "version": "0.3.1",
+      "date": "2026-12-20",
+      "highlights": [
+        "Uploads open the Windows file picker"
+      ],
+      "fixed": [
+        "Uploads (avatars, logos, pack files) open the Windows file picker; large files such as a loop video upload without trouble."
+      ],
+      "changed": [
+        "The pack files list the current pack's files only."
+      ]
+    },
+    {
+      "version": "0.3.0",
+      "date": "2026-12-20",
+      "highlights": [
+        "Pack files dialog on the Overlays page",
+        "Avatars, team logos and flags on Match"
+      ],
+      "new": [
+        "Overlays page: the pencil next to the pack opens the pack files (loop video, frames, backup avatar).",
+        "A player without an avatar shows the backup avatar on the overlays: the account's own when it set one.",
+        "Match shows the players' avatars, the teams' logos and the flags."
+      ]
+    },
+    {
+      "version": "0.2.0",
+      "date": "2026-12-18",
+      "highlights": [
+        "Read a screenshot into the lineup",
+        "The generic overlay pack",
+        "Update banner"
+      ],
+      "new": [
+        "Screenshot reader on Match: paste (Ctrl+V), drop or choose a screenshot of the in-game bar or the lobby, review every position, then put it in the lineup. Go live stays yours.",
+        "The generic overlay pack, next to the MNEB look.",
+        "A banner says when a newer R6 HUD is available."
+      ]
+    },
+    {
+      "version": "0.1.0",
+      "date": "2026-12-18",
+      "highlights": [
+        "The first release of the new R6 HUD"
+      ],
+      "new": [
+        "The new R6 HUD: a Windows app with a hosted server. Hotkeys switch which player's camera the overlays show; the seven overlays run in your streaming tool; Teams and players, Match with Go live, Readiness and Settings."
+      ]
+    }
+  ]
+}
